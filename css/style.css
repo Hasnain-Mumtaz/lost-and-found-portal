@@ -1,0 +1,167 @@
+/* IMPORT GOOGLE FONTS (Poppins for Professionalism) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Professional Color Palette */
+  --primary-color: #0d6efd;
+  --secondary-color: #6c757d;
+  --success-bg: #d1e7dd;
+  --danger-bg: #f8d7da;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+  /* Light Gray Background */
+  color: #333;
+}
+
+/* NAVBAR: Glassmorphism Effect */
+.navbar {
+  background: rgba(255, 255, 255, 0.95) !important;
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.nav-link {
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link.active {
+  color: var(--primary-color) !important;
+  position: relative;
+}
+
+/* HERO SECTION: Modern Gradient */
+.hero-section {
+  background: linear-gradient(135deg, #ffffff 0%, #f1f1f1 100%);
+  padding: 100px 0;
+  border-radius: 0 0 50px 50px;
+  /* Curve at bottom */
+}
+
+/* CARDS: Lift Up Effect */
+.hover-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+  border-radius: 15px;
+  background: white;
+}
+
+.hover-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* BUTTONS: Pill Shape & Shadows */
+.btn-pill {
+  border-radius: 50px;
+  padding: 10px 25px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.btn-pill:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* ADMIN TABLE */
+.table-hover tbody tr:hover {
+  background-color: #f8f9fa;
+  cursor: pointer;
+}
+
+/* ... keep your existing css ... */
+
+/* SUCCESS MODAL STYLES */
+.custom-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  /* Darker background */
+  backdrop-filter: blur(4px);
+  /* Blur effect */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10000;
+  /* Stays on top of everything */
+  animation: fadeIn 0.3s ease;
+}
+
+.custom-modal {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 20px;
+  text-align: center;
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  transform: scale(0.9);
+  animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+.modal-icon {
+  width: 70px;
+  height: 70px;
+  background: #d1e7dd;
+  color: #198754;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  margin: 0 auto 1.5rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes popIn {
+  to {
+    transform: scale(1);
+  }
+}
+
+/* ... existing css ... */
+
+/* SECURITY BLUR FOR FOUND ITEMS */
+.security-blur {
+  filter: blur(15px);
+  transform: scale(1.1);
+  /* Prevents white edges */
+  transition: filter 0.3s ease;
+  cursor: not-allowed;
+}
+
+.security-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.3);
+  color: white;
+  font-weight: bold;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+  pointer-events: none;
+  /* Lets clicks pass through if needed */
+}

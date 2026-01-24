@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard | Campus Portal</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="icon" href="./assets/Logo.jpg">
+</head>
+
+<body class="d-flex flex-column min-vh-100 bg-light">
+  <nav class="navbar navbar-expand-lg navbar-light sticky-top shadow-sm bg-white">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="./index.html">
+        <img src="./assets/Logo.jpg" alt="Logo" class="rounded-circle me-2" style="width: 40px; height: 40px;" />
+        <span class="fw-bold text-primary">PORTAL ADMIN</span>
+      </a>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-center gap-2">
+          <li class="nav-item"><a class="nav-link" href="./index.html">View Site</a></li>
+          <li class="nav-item"><button id="adminSignOutBtn"
+              class="btn btn-outline-danger btn-sm ms-3 rounded-pill px-3">Sign Out</button></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-5 flex-grow-1">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h2 class="fw-bold text-dark">Database Management</h2>
+      <span class="badge bg-success rounded-pill">System Online</span>
+    </div>
+
+    <div class="card shadow border-0 rounded-4 overflow-hidden">
+      <div class="card-body p-0">
+        <div class="table-responsive">
+          <table class="table table-hover mb-0 align-middle">
+            <thead class="bg-light text-secondary small text-uppercase">
+              <tr>
+                <th class="py-3 ps-4">Type</th>
+                <th class="py-3">Title</th>
+                <th class="py-3">Category</th>
+                <th class="py-3">Location</th>
+                <th class="py-3">Date</th>
+                <th class="py-3 text-end pe-4">Action</th>
+              </tr>
+            </thead>
+            <tbody id="adminTableBody">
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module" src="./js/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "lost-and-found-portal",
+  "version": "1.0.0",
+  "description": "Semester Project",
+  "scripts": {
+    "server": "json-server --watch db.json --port 4000"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.4"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "reference_id": "LF-1001",
+      "type": "Lost",
+      "status": "Active",
+      "secret_key": "Blue123",
+      "title": "Dell Laptop",
+      "category": "Electronics",
+      "location": "Library 2nd Floor",
+      "date": "2026-01-20",
+      "description": "Left it on the table near the window.",
+      "image": "./assets/lost-portal.jpg",
+      "claimant": ""
+    },
+    {
+      "id": "2",
+      "reference_id": "LF-5582",
+      "type": "Found",
+      "status": "Active",
+      "secret_key": "N/A",
+      "title": "Leather Wallet",
+      "category": "Personal Accessories",
+      "location": "Cafeteria",
+      "date": "2026-01-22",
+      "description": "Found under table 4. Contains ID card.",
+      "image": "./assets/found-portal.jpg",
+      "claimant": ""
+    },
+    {
+      "id": "1166",
+      "reference_id": "LF-7754",
+      "type": "Lost",
+      "status": "Active",
+      "secret_key": "Denim",
+      "title": "Jacket",
+      "category": "Clothing",
+      "location": "Computing faculty",
+      "date": "2026-01-24",
+      "description": "",
+      "image": "./assets/lost-portal.jpg"
+    },
+    {
+      "id": "1ca6",
+      "reference_id": "LF-3294",
+      "type": "Found",
+      "status": "Active",
+      "secret_key": "N/A",
+      "title": "Watch",
+      "category": "Accessories",
+      "location": "Computing faculty",
+      "date": "2026-01-23",
+      "description": "",
+      "image": "./assets/found-portal.jpg",
+      "claimant": ""
+    }
+  ]
+}
