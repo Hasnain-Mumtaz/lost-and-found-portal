@@ -45,7 +45,7 @@
       "id": "1ca6",
       "reference_id": "LF-3294",
       "type": "Found",
-      "status": "Active",
+      "status": "Pending",
       "secret_key": "N/A",
       "title": "Watch",
       "category": "Accessories",
@@ -53,7 +53,7 @@
       "date": "2026-01-23",
       "description": "",
       "image": "./assets/found-portal.jpg",
-      "claimant": ""
+      "claimant": "1139"
     }
   ]
 }

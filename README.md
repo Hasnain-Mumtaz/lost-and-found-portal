@@ -50,7 +50,6 @@ npm run server
 - **Architecture:** Separation of Concerns (MVC-inspired structure)
 
 ## Project Structure
-
 ```text
 project-root/
 ├── css/             # Stylesheets (Bootstrap & Custom)
@@ -71,7 +70,6 @@ project-root/
 └── admin.html       # Admin Dashboard
 
 ```
-
 ---
 
 **Submitted by:** Muhammad Hasnain Mumtaz

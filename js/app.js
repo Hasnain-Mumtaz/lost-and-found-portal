@@ -1,9 +1,6 @@
-// js/app.js
-
-// UPDATED IMPORTS (Everything is in the same 'js' folder now)
 import { itemsApi, adminApi } from "./api.js";
 import { TEMPLATES } from "./templates.js";
-import { showToast } from "./utils.js"; // <--- NEW IMPORT
+import { showToast } from "./utils.js";
 
 let allItems = [];
 const path = window.location.pathname;

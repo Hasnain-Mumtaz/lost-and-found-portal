@@ -1,22 +1,22 @@
-/* IMPORT GOOGLE FONTS (Poppins for Professionalism) */
+/* Bringing in Poppins because it looks way cleaner than standard sans-serifs */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
 :root {
-  /* Professional Color Palette */
+  /* Sticking to a professional, blue-dominant theme for trust */
   --primary-color: #0d6efd;
   --secondary-color: #6c757d;
   --success-bg: #d1e7dd;
   --danger-bg: #f8d7da;
-}
+}run no
 
 body {
   font-family: 'Poppins', sans-serif;
   background-color: #f8f9fa;
-  /* Light Gray Background */
+  /* Just a soft gray background so it's not blinding white */
   color: #333;
 }
 
-/* NAVBAR: Glassmorphism Effect */
+/* Glass effect for the navbar so content slides nicely underneath */
 .navbar {
   background: rgba(255, 255, 255, 0.95) !important;
   backdrop-filter: blur(10px);
@@ -28,20 +28,21 @@ body {
   transition: color 0.3s ease;
 }
 
+/* Highlights the page you're currently on */
 .nav-link.active {
   color: var(--primary-color) !important;
   position: relative;
 }
 
-/* HERO SECTION: Modern Gradient */
+/* Subtle gradient for the header area - gives it a modern feel without being too loud */
 .hero-section {
   background: linear-gradient(135deg, #ffffff 0%, #f1f1f1 100%);
   padding: 100px 0;
   border-radius: 0 0 50px 50px;
-  /* Curve at bottom */
+  /* Adds that nice curve at the bottom of the hero */
 }
 
-/* CARDS: Lift Up Effect */
+/* The card lift effect - makes it feel interactive when users browse items */
 .hover-card {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   border: none;
@@ -54,7 +55,7 @@ body {
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
 }
 
-/* BUTTONS: Pill Shape & Shadows */
+/* Rounded buttons look friendlier */
 .btn-pill {
   border-radius: 50px;
   padding: 10px 25px;
@@ -70,15 +71,13 @@ body {
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 
-/* ADMIN TABLE */
+/* Highlight rows in the admin panel so it's easier to read */
 .table-hover tbody tr:hover {
   background-color: #f8f9fa;
   cursor: pointer;
 }
 
-/* ... keep your existing css ... */
-
-/* SUCCESS MODAL STYLES */
+/* Styles for the Success Popup - ensuring it grabs attention */
 .custom-modal-overlay {
   position: fixed;
   top: 0;
@@ -86,14 +85,14 @@ body {
   width: 100%;
   height: 100%;
   background: rgba(0, 0, 0, 0.6);
-  /* Darker background */
+  /* Dark backdrop to focus focus on the modal */
   backdrop-filter: blur(4px);
-  /* Blur effect */
+  /* Blurs the background content slightly */
   display: flex;
   justify-content: center;
   align-items: center;
   z-index: 10000;
-  /* Stays on top of everything */
+  /* Needs to be on top of literally everything */
   animation: fadeIn 0.3s ease;
 }
 
@@ -132,19 +131,18 @@ body {
   }
 }
 
+/* This creates that bouncy pop-in effect for the modal */
 @keyframes popIn {
   to {
     transform: scale(1);
   }
 }
 
-/* ... existing css ... */
-
-/* SECURITY BLUR FOR FOUND ITEMS */
+/* Blur effect for sensitive images (like found IDs or personal items) */
 .security-blur {
   filter: blur(15px);
   transform: scale(1.1);
-  /* Prevents white edges */
+  /* Scaling up prevents white edges from showing during the blur */
   transition: filter 0.3s ease;
   cursor: not-allowed;
 }
@@ -163,5 +161,5 @@ body {
   font-weight: bold;
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
   pointer-events: none;
-  /* Lets clicks pass through if needed */
+  /* Clicks should pass through, mainly just a visual blocker */
 }
