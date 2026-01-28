@@ -46,7 +46,7 @@ npm run server
 
 ## Technical Specifications
 - **Frontend:** HTML5, CSS3, Bootstrap 5, JavaScript (ES6 Modules)
-- **Backend:** JSON Server (Mock API)
+- **Backend:** Local JSON Server (db.json)
 - **Architecture:** Separation of Concerns (MVC-inspired structure)
 
 ## Project Structure
